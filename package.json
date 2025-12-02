@@ -1,0 +1,20 @@
+{
+  "name": "meetp2p-signaling",
+  "version": "1.0.0",
+  "main": "server.js",
+   "scripts": {
+    "start": "node server.js",
+    "start:dev": "NODE_ENV=development nodemon server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "rotating-file-stream": "^3.2.7",
+    "winston": "^3.18.3",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+     "nodemon": "^3.1.11"
+  }
+}
